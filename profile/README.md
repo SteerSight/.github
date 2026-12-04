@@ -9,7 +9,7 @@
 
 <p align="center">
   World-model-guided robotics for stroke thrombectomy, at the University of Minnesota.<br>
-  <a href="https://trust-umn.github.io">Website</a>
+  <a href="https://steersight.github.io">Website</a>
 </p>
 
 ---
